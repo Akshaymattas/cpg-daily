@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-12",
+ "items": [],
+ "failed_feeds": [
+  "https://www.just-food.com/feed/",
+  "https://www.just-drinks.com/feed/",
+  "https://www.cosmeticsdesign-europe.com/arc/outboundfeeds/rss/",
+  "https://www.retaildetail.eu/feed/",
+  "https://www.retailgazette.co.uk/feed/",
+  "https://www.thegrocer.co.uk/rss"
+ ]
+}
