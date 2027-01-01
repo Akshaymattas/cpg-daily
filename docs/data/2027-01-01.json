@@ -1,0 +1,47 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "title": "ESM\u2019s Retail Wrap \u2013 DIA, Coop Alleanza 3.0, Idea-CG, Lidl Hungary",
+   "link": "https://www.esmmagazine.com/retail/esms-retail-wrap-dia-coop-alleanza-3-0-idea-cg-lidl-hungary-328701",
+   "summary": "DIA refinances debt; Coop Alleanza 3.0 launches online store; Idea-CG to close 19 stores; and Lidl Hungary invests in store modernisation.",
+   "source": "ESM Magazine",
+   "time": "2026-12-31T14:00:18+00:00",
+   "category": "M&A & Investments",
+   "score": 1
+  },
+  {
+   "title": "Fewer Danes Prioritise Animal Welfare On New Year\u2019s Eve, Study Finds",
+   "link": "https://www.esmmagazine.com/retail/fewer-danes-prioritise-animal-welfare-on-new-years-eve-study-finds-329434",
+   "summary": "Just 17% of Danish consumers prioritise animal welfare when planning New Year\u2019s Eve dinner, compared with 31% at Christmas, a survey showed.",
+   "source": "ESM Magazine",
+   "time": "2026-12-31T13:00:56+00:00",
+   "category": "Other Headlines",
+   "score": 1
+  },
+  {
+   "title": "Cool Under Pressure: Challenges Facing Retail Refrigeration",
+   "link": "https://www.esmmagazine.com/features/cool-under-pressure-challenges-facing-retail-refrigeration-329106",
+   "summary": "The heat is on for refrigeration providers and users as changing climatic, economic and regulatory conditions necessitate a fresh approach.",
+   "source": "ESM Magazine",
+   "time": "2027-01-01T10:00:26+00:00",
+   "category": "Regulatory & Sustainability",
+   "score": 0
+  },
+  {
+   "title": "Refrigeration Under Review: Prof Judith Evans On Future-Proofing Retail Cooling",
+   "link": "https://www.esmmagazine.com/features/refrigeration-under-review-future-proofing-retail-cooling-329109",
+   "summary": "With summer temperatures rising and F-gas rules changing, Prof Judith Evans sets out practical steps retailers can prepare for the future.",
+   "source": "ESM Magazine",
+   "time": "2027-01-01T10:00:11+00:00",
+   "category": "Retail & Distribution",
+   "score": 0
+  }
+ ],
+ "failed_feeds": [
+  "https://www.just-food.com/feed/",
+  "https://www.just-drinks.com/feed/",
+  "https://www.cosmeticsdesign-europe.com/arc/outboundfeeds/rss/",
+  "https://www.thegrocer.co.uk/rss"
+ ]
+}
